@@ -1,6 +1,6 @@
 # ICS2017 Programming Assignment
 
-This project is the programming assignment of the class ICS(Introduction to Computer System) in Department of Computer Science and Technology, Nanjing University.
+This repository contains my implementation of the 2017 programming assignments for Nanjing University's Introduction to Computer Systems course. The assignments build a small computer system to show how a program runs, from the CPU executing instructions to an operating system loading applications and handling their system calls. A port of *The Legend of Sword and Fairy* (仙剑奇侠传) is one of the applications used in the course.
 
 **I completed every stage of the ICS2017 PA, from PA0 through PA5, including the optional PA5.**
 
@@ -21,9 +21,9 @@ To initialize, run
 bash init.sh
 ```
 
-The following subprojects are included.
+## System components
 
-* [NEMU](https://github.com/NJU-ProjectN/nemu)
-* [Nexus-am](https://github.com/NJU-ProjectN/nexus-am)
-* [Nanos-lite](https://github.com/NJU-ProjectN/nanos-lite)
-* [Navy-apps](https://github.com/NJU-ProjectN/navy-apps)
+* **NEMU** emulates a teaching subset of x86, including the CPU, memory, and devices such as the keyboard and display. [NEMU source](https://github.com/NJU-ProjectN/nemu)
+* **Nexus-AM** gives the operating system a common interface to hardware services such as interrupts and device I/O. [Nexus-AM source](https://github.com/NJU-ProjectN/nexus-am)
+* **Nanos-lite** runs on Nexus-AM and provides program loading, system calls, a simple file system, and task scheduling. [Nanos-lite source](https://github.com/NJU-ProjectN/nanos-lite)
+* **Navy-apps** provides the user-space libraries and applications that run on Nanos-lite. [Navy-apps source](https://github.com/NJU-ProjectN/navy-apps)
